@@ -7,7 +7,7 @@
 |-folder -f|string||指定加载的SB文件夹|
 |-debug||DebugMode|是否显示DEBUG内容|
 |-disable_hp_fps_limit||EnableHighPrecisionFPSLimit|禁止高精度帧率渲染限制|
-|-fps|uint|MaxFPS|帧率控制,EnableHighPrecisionFPSLimit=false才有用|
+|-fps|uint|MaxFPS|fps限制,0代表不限制|
 |-ssaa|uint|SsaaLevel|使用SSAA处理画面,其值n将会表达成(2^n)倍SSAA渲染|
 |-enable_loop_expand||EnableLoopCommandExpand|解析时将Loop命令展开|
 |-parallel_update_limit -pu|uint|ParallelUpdateObjectsLimitCount|使用并行更新物件阙值(当同屏物件数量超过这个值会并行计算物件)|
