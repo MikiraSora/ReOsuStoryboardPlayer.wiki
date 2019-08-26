@@ -6,6 +6,7 @@
 |-multi_instance_render -mtr|uint|DrawCallInstanceCountMax|多实例渲染最大物件数量|
 |-folder -f|string||指定加载的SB文件夹|
 |-debug||DebugMode|是否显示DEBUG内容|
+|-cli|||是否使用命令行交互操控播放器([命令用法](https://github.com/MikiraSora/ReOsuStoryboardPlayer/blob/master/ReOsuStoryboardPlayer/Tools/DefaultTools/CLIController/CLIControllerDebugger.cs#L50-L171))|
 |-disable_hp_fps_limit||EnableHighPrecisionFPSLimit|禁止高精度帧率渲染限制|
 |-fps|uint|MaxFPS|fps限制,0代表不限制|
 |-ssaa|uint|SsaaLevel|使用SSAA处理画面,其值n将会表达成(2^n)倍SSAA渲染|
@@ -21,6 +22,10 @@
 |-parse|"osb"或"osu"||将播放器解析好的SB内容再输出到文件上,通常用于过滤含有变量的SB代码|
 |-parse_output|string||指定解析好的SB内容保存文件路径|
 |-show_profile_suggest||ShowProfileSuggest|使用优化器的时候顺便输出优化提示内容|
+||
+|-loop|||设置播放器为循环来回播放模式|
+|-loop_start_time|uint||设置循环播放的起始时间(默认为0)|
+|-loop_end_time|uint||设置循环播放的截止时间(默认为音频时间末尾)|
 ||
 |-encode| |EncodingEnvironment|是否生成视频文件(会有播放器部分功能无法使用)|
 |-encoding_fps|uint||视频帧率|
