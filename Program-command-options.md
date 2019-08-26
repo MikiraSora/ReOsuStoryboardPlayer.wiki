@@ -1,3 +1,11 @@
+### 用法
+* 普通播放某个SB文件夹
+> ReOsuStoryBoardPlayer.exe "695053 BlackY - Double Pendulum"
+
+* 将某个SB文件夹渲染成视频,视频画面2560x1440,帧率144,码率80000且使用N卡编码,播放器预览画面为1600x900.
+> ReOsuStoryBoardPlayer.exe "695053 BlackY - Double Pendulum" -fw 2560 -fh 1440 -w 1600 -h 900 -encode -encoding_fps 144 -encoding_bitrate 80000 -encoding_encoder_name "h264_nvenc" -encoding_output_path "video_output.mp4"
+
+### 参数解释
 |选项|值类型|对应的config.ini名称|Description|
 |---------|----------|----------|----------|
 |-help| ||显示帮助文本|
