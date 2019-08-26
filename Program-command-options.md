@@ -2,6 +2,9 @@
 * 普通播放某个SB文件夹
 > ReOsuStoryBoardPlayer.exe "695053 BlackY - Double Pendulum"
 
+* 普通播放某个SB文件夹,完全优化物件,限制FPS为144fps而且使用4倍SSAA.
+> ReOsuStoryBoardPlayer.exe "695053 BlackY - Double Pendulum" -optimzer_level 4 -fps 144 -ssaa 2
+
 * 将某个SB文件夹渲染成视频,视频画面2560x1440,帧率144,码率80000且使用N卡编码,播放器预览画面为1600x900.
 > ReOsuStoryBoardPlayer.exe "695053 BlackY - Double Pendulum" -fw 2560 -fh 1440 -w 1600 -h 900 -encode -encoding_fps 144 -encoding_bitrate 80000 -encoding_encoder_name "h264_nvenc" -encoding_output_path "video_output.mp4"
 
@@ -16,6 +19,7 @@
 |-debug||DebugMode|是否显示DEBUG内容|
 |-cli|||是否使用命令行交互操控播放器([命令用法](https://github.com/MikiraSora/ReOsuStoryboardPlayer/blob/master/ReOsuStoryboardPlayer/Tools/DefaultTools/CLIController/CLIControllerDebugger.cs#L50-L171))|
 |-disable_hp_fps_limit||EnableHighPrecisionFPSLimit|禁止高精度帧率渲染限制|
+|-disable_update_check||EnableUpdateCheck|禁止播放器检查更新|
 |-fps|uint|MaxFPS|fps限制,0代表不限制|
 |-ssaa|uint|SsaaLevel|使用SSAA处理画面,其值n将会表达成(2^n)倍SSAA渲染|
 |-enable_loop_unrolling 或 -enable_loop_unwinding||EnableLoopCommandUnrolling|解析时将Loop命令展开|
@@ -26,7 +30,7 @@
 |-fun_reverse_easing| |FunReverseEasing|反转命令的缓动函数|
 |-full_screen||EnableFullScreen|是否全屏播放(可按F键切换)|
 |-borderless||EnableBorderless|是否无边窗播放(可按B键切换)|
-|-enable_runtime_optimze||EnableRuntimeOptimzeObjects|允许播放器使用各种运行时优化功能，但可能会增加解析时间以及占用大量的内存|
+|-optimzer_level|uint|StoryboardObjectOptimzeLevel|解析SB的优化等级(默认2,大多数SB在执行和渲染效率有明显提升，但解析时间会变长)|
 |-parse|"osb"或"osu"||将播放器解析好的SB内容再输出到文件上,通常用于过滤含有变量的SB代码|
 |-parse_output|string||指定解析好的SB内容保存文件路径|
 |-show_profile_suggest||ShowProfileSuggest|使用优化器的时候顺便输出优化提示内容|
