@@ -10,7 +10,7 @@
 |-disable_hp_fps_limit||EnableHighPrecisionFPSLimit|禁止高精度帧率渲染限制|
 |-fps|uint|MaxFPS|fps限制,0代表不限制|
 |-ssaa|uint|SsaaLevel|使用SSAA处理画面,其值n将会表达成(2^n)倍SSAA渲染|
-|-enable_loop_expand||EnableLoopCommandExpand|解析时将Loop命令展开|
+|-enable_loop_unrolling 或 -enable_loop_unwinding||EnableLoopCommandUnrolling|解析时将Loop命令展开|
 |-parallel_update_limit -pu|uint|ParallelUpdateObjectsLimitCount|使用并行更新物件阙值(当同屏物件数量超过这个值会并行计算物件)|
 |-enable_timestamp| |EnableTimestamp|启用时间平滑插值计算，对于高帧率会画面会更加丝滑流畅，但对低帧率可能出现音画不同步现象|
 |-mini| |MiniMode|启用迷你模式，不会显示输出任何信息,以及不显示多余窗口|
